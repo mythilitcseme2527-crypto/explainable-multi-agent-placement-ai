@@ -1,0 +1,431 @@
+{
+  "status": "trained",
+  "trained_at": "2026-12-18T16:06:22.916733+00:00",
+  "dataset_name": "placement_synthetic_demo.csv",
+  "is_synthetic_demo": true,
+  "dataset_disclaimer": "Synthetic demonstration dataset results \u2014 for system testing and demonstration only, not real student findings.",
+  "split_protocol": {
+    "train_ratio": 0.8,
+    "test_ratio": 0.2,
+    "stratified": true,
+    "random_seed": 42,
+    "total_samples": 600,
+    "train_samples": 480,
+    "test_samples": 120,
+    "class_distribution_test": {
+      "Low": 47,
+      "Medium": 35,
+      "High": 38
+    }
+  },
+  "models": [
+    {
+      "model_key": "decision_tree",
+      "model_name": "Decision Tree",
+      "feature_count": 11,
+      "note": "Traditional baseline classifier on core academic, skill, and assessment features.",
+      "accuracy": 0.9,
+      "macro_precision": 0.8981,
+      "macro_recall": 0.8968,
+      "macro_f1": 0.8961,
+      "weighted_precision": 0.905,
+      "weighted_recall": 0.9,
+      "weighted_f1": 0.9013,
+      "confusion_matrix": {
+        "labels": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "matrix": [
+          [
+            44,
+            3,
+            0
+          ],
+          [
+            2,
+            31,
+            2
+          ],
+          [
+            0,
+            5,
+            33
+          ]
+        ]
+      },
+      "classification_report": {
+        "Low": {
+          "precision": 0.9565217391304348,
+          "recall": 0.9361702127659575,
+          "f1-score": 0.946236559139785,
+          "support": 47.0
+        },
+        "Medium": {
+          "precision": 0.7948717948717948,
+          "recall": 0.8857142857142857,
+          "f1-score": 0.8378378378378378,
+          "support": 35.0
+        },
+        "High": {
+          "precision": 0.9428571428571428,
+          "recall": 0.868421052631579,
+          "f1-score": 0.9041095890410958,
+          "support": 38.0
+        },
+        "accuracy": 0.9,
+        "macro avg": {
+          "precision": 0.8980835589531241,
+          "recall": 0.8967685170372741,
+          "f1-score": 0.8960613286729062,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.9050467165684556,
+          "recall": 0.9,
+          "f1-score": 0.9012800582287988,
+          "support": 120.0
+        }
+      }
+    },
+    {
+      "model_key": "naive_bayes",
+      "model_name": "Naive Bayes",
+      "feature_count": 11,
+      "note": "Traditional probabilistic baseline classifier on core features.",
+      "accuracy": 0.95,
+      "macro_precision": 0.9485,
+      "macro_recall": 0.9533,
+      "macro_f1": 0.9494,
+      "weighted_precision": 0.9543,
+      "weighted_recall": 0.95,
+      "weighted_f1": 0.9506,
+      "confusion_matrix": {
+        "labels": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "matrix": [
+          [
+            43,
+            4,
+            0
+          ],
+          [
+            0,
+            34,
+            1
+          ],
+          [
+            0,
+            1,
+            37
+          ]
+        ]
+      },
+      "classification_report": {
+        "Low": {
+          "precision": 1.0,
+          "recall": 0.9148936170212766,
+          "f1-score": 0.9555555555555556,
+          "support": 47.0
+        },
+        "Medium": {
+          "precision": 0.8717948717948718,
+          "recall": 0.9714285714285714,
+          "f1-score": 0.918918918918919,
+          "support": 35.0
+        },
+        "High": {
+          "precision": 0.9736842105263158,
+          "recall": 0.9736842105263158,
+          "f1-score": 0.9736842105263158,
+          "support": 38.0
+        },
+        "accuracy": 0.95,
+        "macro avg": {
+          "precision": 0.9484930274403959,
+          "recall": 0.953335466325388,
+          "f1-score": 0.9493862283335969,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.9542735042735042,
+          "recall": 0.95,
+          "f1-score": 0.9506106106106106,
+          "support": 120.0
+        }
+      }
+    },
+    {
+      "model_key": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "feature_count": 11,
+      "note": "Traditional linear multiclass baseline on standardized core features.",
+      "accuracy": 0.975,
+      "macro_precision": 0.9737,
+      "macro_recall": 0.9754,
+      "macro_f1": 0.9737,
+      "weighted_precision": 0.977,
+      "weighted_recall": 0.975,
+      "weighted_f1": 0.9752,
+      "confusion_matrix": {
+        "labels": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "matrix": [
+          [
+            46,
+            1,
+            0
+          ],
+          [
+            0,
+            35,
+            0
+          ],
+          [
+            0,
+            2,
+            36
+          ]
+        ]
+      },
+      "classification_report": {
+        "Low": {
+          "precision": 1.0,
+          "recall": 0.9787234042553191,
+          "f1-score": 0.989247311827957,
+          "support": 47.0
+        },
+        "Medium": {
+          "precision": 0.9210526315789473,
+          "recall": 1.0,
+          "f1-score": 0.958904109589041,
+          "support": 35.0
+        },
+        "High": {
+          "precision": 1.0,
+          "recall": 0.9473684210526315,
+          "f1-score": 0.972972972972973,
+          "support": 38.0
+        },
+        "accuracy": 0.975,
+        "macro avg": {
+          "precision": 0.9736842105263158,
+          "recall": 0.9753639417693168,
+          "f1-score": 0.9737081314633237,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.9769736842105262,
+          "recall": 0.975,
+          "f1-score": 0.9752436705375281,
+          "support": 120.0
+        }
+      }
+    },
+    {
+      "model_key": "random_forest",
+      "model_name": "Random Forest",
+      "feature_count": 11,
+      "note": "Traditional Random Forest baseline on core features (without multi-agent skill-gap alignment).",
+      "accuracy": 0.95,
+      "macro_precision": 0.9502,
+      "macro_recall": 0.9502,
+      "macro_f1": 0.9502,
+      "weighted_precision": 0.95,
+      "weighted_recall": 0.95,
+      "weighted_f1": 0.95,
+      "confusion_matrix": {
+        "labels": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "matrix": [
+          [
+            44,
+            3,
+            0
+          ],
+          [
+            3,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            38
+          ]
+        ]
+      },
+      "classification_report": {
+        "Low": {
+          "precision": 0.9361702127659575,
+          "recall": 0.9361702127659575,
+          "f1-score": 0.9361702127659575,
+          "support": 47.0
+        },
+        "Medium": {
+          "precision": 0.9142857142857143,
+          "recall": 0.9142857142857143,
+          "f1-score": 0.9142857142857143,
+          "support": 35.0
+        },
+        "High": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 38.0
+        },
+        "accuracy": 0.95,
+        "macro avg": {
+          "precision": 0.9501519756838905,
+          "recall": 0.9501519756838905,
+          "f1-score": 0.9501519756838905,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.95,
+          "recall": 0.95,
+          "f1-score": 0.95,
+          "support": 120.0
+        }
+      }
+    },
+    {
+      "model_key": "proposed_multi_agent_rf",
+      "model_name": "Proposed Explainable Multi-Agent AI Framework",
+      "feature_count": 14,
+      "note": "Uses the same Random Forest classification algorithm inside the Readiness Agent, combined with Profile Agent aggregation, Skill-Gap Agent cosine similarity & gap features, SHAP/LIME explainability, and Recommendation orchestration.",
+      "accuracy": 0.95,
+      "macro_precision": 0.9477,
+      "macro_recall": 0.9492,
+      "macro_f1": 0.9481,
+      "weighted_precision": 0.9514,
+      "weighted_recall": 0.95,
+      "weighted_f1": 0.9504,
+      "confusion_matrix": {
+        "labels": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "matrix": [
+          [
+            45,
+            2,
+            0
+          ],
+          [
+            1,
+            33,
+            1
+          ],
+          [
+            0,
+            2,
+            36
+          ]
+        ]
+      },
+      "classification_report": {
+        "Low": {
+          "precision": 0.9782608695652174,
+          "recall": 0.9574468085106383,
+          "f1-score": 0.967741935483871,
+          "support": 47.0
+        },
+        "Medium": {
+          "precision": 0.8918918918918919,
+          "recall": 0.9428571428571428,
+          "f1-score": 0.9166666666666666,
+          "support": 35.0
+        },
+        "High": {
+          "precision": 0.972972972972973,
+          "recall": 0.9473684210526315,
+          "f1-score": 0.96,
+          "support": 38.0
+        },
+        "accuracy": 0.95,
+        "macro avg": {
+          "precision": 0.9477085781433608,
+          "recall": 0.9492241241401375,
+          "f1-score": 0.9481362007168458,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.9513954171562867,
+          "recall": 0.95,
+          "f1-score": 0.9503933691756271,
+          "support": 120.0
+        }
+      }
+    }
+  ],
+  "global_feature_importances": [
+    {
+      "feature": "avg_positive_skill_gap",
+      "importance": 0.2471
+    },
+    {
+      "feature": "avg_assessment_pct",
+      "importance": 0.167
+    },
+    {
+      "feature": "latest_assessment_pct",
+      "importance": 0.1609
+    },
+    {
+      "feature": "communication_score",
+      "importance": 0.0865
+    },
+    {
+      "feature": "technical_skill_avg",
+      "importance": 0.0689
+    },
+    {
+      "feature": "programming_skill_avg",
+      "importance": 0.0689
+    },
+    {
+      "feature": "skills_meeting_ratio",
+      "importance": 0.0603
+    },
+    {
+      "feature": "aptitude_score",
+      "importance": 0.0487
+    },
+    {
+      "feature": "cgpa",
+      "importance": 0.0296
+    },
+    {
+      "feature": "projects_count",
+      "importance": 0.0205
+    },
+    {
+      "feature": "internships_count",
+      "importance": 0.0192
+    },
+    {
+      "feature": "assessment_trend_delta",
+      "importance": 0.0112
+    },
+    {
+      "feature": "cosine_similarity",
+      "importance": 0.0078
+    },
+    {
+      "feature": "certifications_count",
+      "importance": 0.0033
+    }
+  ]
+}
